@@ -75,8 +75,8 @@ SPACING SYSTEM
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #fff;
-  --foreground: #52525c;
+  --background: #101010;
+  --foreground: #efefef;
 }
 
 /* * {
@@ -88,6 +88,54 @@ SPACING SYSTEM
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+
+  --text-h1: clamp(2.25rem, 3vw + 1rem, 4rem); /* 36–64px */
+  --text-h2: clamp(1.875rem, 2vw + 1rem, 3rem); /* 30–48px */
+  --text-h3: clamp(1.5rem, 1.25vw + 1rem, 2.25rem); /* 24–36px */
+  --text-h4: clamp(1.25rem, 0.75vw + 1rem, 1.75rem); /* 20–28px */
+
+  --text-body-lg: clamp(1.125rem, 0.25vw + 1rem, 1.25rem); /* 18–20px */
+  --text-body: clamp(1rem, 0.25vw + 0.95rem, 1.125rem); /* 16–18px */
+
+  --text-small: 0.875rem; /* 14px */
+  --text-button: clamp(0.9375rem, 0.15vw + 0.9rem, 1rem); /* 15–16px */
+
+  --bg-light-section: #f7f7f7;
+  --bg-dark-section: #101010;
+
+  --text-light-purple: #7f22fe;
+  --bg-light-purple: #7f22fe;
+
+  --text-light-grey-heading: #27272a;
+  --text-light-grey: #52525c;
+
+  /* dark-mode */
+  --text-dark-purple: #8e51ff;
+  --bg-dark-purple: #8e51ff;
+
+  --text-dark-grey-heading: #f4f4f5;
+  --text-dark-grey: #e4e4e7;
+  --text-dark-grey: #d4d4d8;
+
+  /* COLORS
+
+Main color: #8F76F3 - violet-400
+Tint/Lighter:
+
+Shade/Darker:
+Accent color:
+Grey color: 
+
+Heading - #2a2627 - text-zinc-800
+text - #52525c - text-zinc-600
+icon: fill-violet-600
+      group-hover:fill-violet-700
+
+Dark mode:
+Heading - #f5f4f4 - text-zinc-100
+text - #9f9fa9 - text-zinc-400
+icon: fill-violet-500
+      group-hover:fill-violet-600 */
   --shadow-input:
     0px 2px 3px -1px rgba(0, 0, 0, 0.1), 0px 1px 0px 0px rgba(25, 28, 33, 0.02),
     0px 0px 0px 1px rgba(25, 28, 33, 0.08);
@@ -148,4 +196,5 @@ SPACING SYSTEM
 body {
   background: var(--background);
   color: var(--foreground);
+  font-size: var(--text-body);
 }

@@ -22,7 +22,7 @@ export const ICONS = {
 export const navItems = [
   {
     name: "About",
-    link: "/about",
+    link: "/",
     icon: ICONS.userIcon,
   },
   {
@@ -42,7 +42,7 @@ export const navItems = [
   },
   {
     name: "Contact",
-    link: "/contact",
+    link: "/#contact",
     icon: ICONS.phoneIcon,
   },
 ];

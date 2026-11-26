@@ -13,10 +13,18 @@ export const cardsAwards = [
   {
     title: "Top Performer",
     description: "2024 - 2025",
-    icon: <FaAward className="h-4 w-4 text-violet-500" />,
+    icon: <FaTrophy className="h-4 w-4 text-violet-500" />,
     src: "https://res.cloudinary.com/kavin-crew/image/upload/v1768064350/portfolio-images/achievements-yotpo_y23f20.jpg",
     content:
       "As I wrap up my time at Yotpo, I wanted to take a moment to reflect on a chapter that truly shaped me—not just as a developer, but as a professional. I recently received a formal certification summarizing my performance rankings throughout my entire tenure, and I’m incredibly proud and humbled to share these results",
+  },
+  {
+    title: "Extra Mile Award",
+    description: "December 2024",
+    icon: <FaAward className="h-4 w-4 text-violet-500" />,
+    src: "https://res.cloudinary.com/kavin-crew/image/upload/v1783048477/portfolio-images/Extra_Mile_Award_kp42lv.webp",
+    content:
+      "Awarded for clear, proactive communication and stepping up alongside the Customer Success Manager to coordinate and complete dual client deliverables smoothly and keeping client accounts on track.",
   },
   {
     title: "Top Performer",

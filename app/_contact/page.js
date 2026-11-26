@@ -1,6 +1,7 @@
 "use client";
 
 import { cn } from "@/app/_lib/utils";
+import Link from "next/link";
 import HeadingSecondary from "@/app/_components/HeadingSecondary";
 import Paragraph from "@/app/_components/Paragraph";
 import { Label } from "@/app/_components/ui/label";
@@ -8,20 +9,10 @@ import { Input } from "@/app/_components/ui/input";
 import { useActionState, useEffect } from "react";
 import { sendEmail } from "@/app/api/actions/route";
 import toast from "react-hot-toast";
+import { socialLinks } from "@/app/_data/heroContent";
+import HeadingQuaternary from "@/app/_components/HeadingTertiary";
 
 export default function ContactPage() {
-  const [state, formAction, isPending] = useActionState(sendEmail, null);
-
-  useEffect(() => {
-    if (!state) return;
-
-    if (state.success) {
-      toast.success(state.message || "Message sent!");
-    } else {
-      toast.error(state.message || "Something went wrong.");
-    }
-  }, [state]);
-
   return (
     <section className="relative bg-white min-h-dvh dark:bg-neutral-950 mx-auto pb-20 pt-32 px-4 md:px-8 lg:pb-32">
       <div className="max-w-7xl mx-auto pb-20 px-4 md:px-8">
@@ -41,8 +32,46 @@ export default function ContactPage() {
             Have something in mind? Drop a message below and let’s discuss your
             project.
           </p>
+          <HeadingQuaternary className="mt-8">
+            Let&apos;s connect
+          </HeadingQuaternary>
 
-          <form className="my-8" action={formAction}>
+          <div>
+            <ul role="list">
+              {socialLinks.map((link) => (
+                <li key={link.socialLinks} className="mt-4 flex">
+                  <Link
+                    className="group flex text-sm font-medium text-zinc-600 dark:text-zinc-300 hover:text-violet-400 dark:hover:text-violet-400"
+                    href={link.link}
+                  >
+                    {link.icon}
+                    <span className="ml-4 leading-6">
+                      Follow on {link.socialLinks}
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <div className="mt-8 border-t border-zinc-100 pt-8 dark:border-zinc-700/40 flex">
+              <Link
+                className="group flex text-sm font-medium text-zinc-600 dark:text-zinc-300 hover:text-violet-400 dark:hover:text-violet-400"
+                href="mailto:abreganakavin@gmail.com"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  className="h-6 w-6 flex-none fill-violet-600 transition group-hover:fill-violet-700 dark:fill-violet-500 dark:group-hover:fill-violet-600 duration-300"
+                >
+                  <path
+                    fillRule="evenodd"
+                    d="M6 5a3 3 0 0 0-3 3v8a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3V8a3 3 0 0 0-3-3H6Zm.245 2.187a.75.75 0 0 0-.99 1.126l6.25 5.5a.75.75 0 0 0 .99 0l6.25-5.5a.75.75 0 0 0-.99-1.126L12 12.251 6.245 7.187Z"
+                  ></path>
+                </svg>
+                <span className="ml-4 leading-6">abreganakavin@gmail.com</span>
+              </Link>
+            </div>
+          </div>
+          {/* <form className="my-8" action={formAction}>
             <div className="mb-4 flex flex-col space-y-2 md:flex-row md:space-y-0 md:space-x-2">
               <LabelInputContainer>
                 <Label htmlFor="name">Full Name</Label>
@@ -86,7 +115,7 @@ export default function ContactPage() {
               {isPending ? "Sending..." : "Send Message"}
               <BottomGradient />
             </button>
-          </form>
+          </form> */}
         </div>
       </div>
     </section>

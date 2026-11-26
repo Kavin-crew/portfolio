@@ -10,9 +10,64 @@ const inter = Inter({
   weight: ["400", "700"],
 });
 
+const siteUrl = "https://kavin-abregana.vercel.app";
+
 export const metadata = {
-  title: "Kavin A. - Portfolio",
-  description: "Portfolio of Kavin A. - a Front-end Developer",
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: "Kavin Abregana — WordPress, Elementor & Front-End Developer",
+    template: "%s | Kavin Abregana",
+  },
+  description:
+    "Front-End & WordPress Developer based in Cebu, Philippines with 5+ years of experience building fast, conversion-driven websites with Elementor, React, Next.js, and 99% uptime.",
+  keywords: [
+    "Kavin Abregana",
+    "Front-End Developer Philippines",
+    "WordPress Developer Cebu",
+    "Elementor Specialist",
+    "Web Developer Remote Philippines",
+    "React Next.js Developer",
+    "Website Speed Optimization",
+  ],
+  authors: [{ name: "Kavin F. Abregana", url: siteUrl }],
+  creator: "Kavin F. Abregana",
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    url: siteUrl,
+    siteName: "Kavin Abregana Portfolio",
+    title: "Kavin Abregana — WordPress, Elementor & Front-End Developer",
+    description:
+      "5+ years building fast, reliable websites that turn visitors into customers. Specializing in WordPress, Elementor, React, and 99% uptime site maintenance.",
+    images: [
+      {
+        url: "/og-image.png", // Add a 1200x630px preview image inside your /public folder
+        width: 1200,
+        height: 630,
+        alt: "Kavin Abregana — Front-End & WordPress Developer Portfolio",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Kavin Abregana — WordPress, Elementor & Front-End Developer",
+    description:
+      "Front-End & WordPress Developer with 5+ years of experience building fast, high-converting websites.",
+    images: ["/og-image.png"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
 };
 
 export default function RootLayout({ children }) {
@@ -27,7 +82,7 @@ export default function RootLayout({ children }) {
           <NavbarDemo />
           <main className="w-full">
             {children}
-            <Toaster position="top-right" />
+            {/* <Toaster position="top-right" /> */}
           </main>
         </ThemeProvider>
       </body>
