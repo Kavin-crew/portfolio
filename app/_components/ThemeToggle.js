@@ -21,10 +21,10 @@ export default function ThemeToggle() {
     <button
       onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
       aria-label="Switch to dark theme"
-      className="group h-7.5 w-7.5 rounded-full bg-white/90 flex justify-center items-center cursor-pointer shadow-lg ring-1 shadow-zinc-800/5 ring-zinc-900/5 backdrop-blur-sm transition dark:bg-zinc-800/90 dark:ring-white/10 dark:hover:ring-white/20"
+      className="group h-7.5 w-7.5 rounded-full bg-(--icon-bg) flex justify-center items-center cursor-pointer shadow-lg ring-1 shadow-zinc-800/5 ring-zinc-900/5 backdrop-blur-sm transition dark:bg-zinc-800/90 dark:ring-white/10 dark:hover:ring-white/20"
     >
       <SunIcon
-        className="h-4 w-4 fill-zinc-100 stroke-zinc-500 transition group-hover:fill-zinc-200 group-hover:stroke-zinc-700 dark:hidden 
+        className="h-4 w-4 transition fill-(--icon-primary) stroke-(--color-btn-primary-hover) group-hover:fill-zinc-200 group-hover:stroke-zinc-700 dark:hidden 
         [@media(prefers-color-scheme:dark)]:fill-violet-50 
         [@media(prefers-color-scheme:dark)]:stroke-violet-500 
         [@media(prefers-color-scheme:dark)]:group-hover:fill-violet-50 

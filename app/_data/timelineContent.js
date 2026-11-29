@@ -3,6 +3,7 @@ import HeadingSecondary from "@/app/_components/HeadingSecondary";
 import HeadingTertiary from "@/app/_components/HeadingTertiary";
 import Paragraph from "@/app/_components/Paragraph";
 import { ThreeDMarquee } from "@/app/_components/ui//3d-marquee";
+import Image from "next/image";
 
 // Timeline images
 export const workScreenshot = [
@@ -508,6 +509,19 @@ export const timelineData = [
           troubleshooting to deliver fast, secure, and user-friendly web
           experiences.
         </Paragraph>
+
+        <Link
+          href="https://wordpress-1563545-6653705.cloudwaysapps.com/"
+          target="_blank"
+        >
+          <Image
+            src="https://res.cloudinary.com/kavin-crew/image/upload/v1795843605/portfolio-images/Stefano-Pasarello-_-The-Tax-Polyglot-11-28-2026_10_53_AM-mockup_d4delh.webp"
+            width="822"
+            height="500"
+            alt="Personal branding website of Stefano Pasarello in laptop and mobile view"
+            className="rounded-2xl"
+          />
+        </Link>
       </div>
     ),
   },
@@ -540,7 +554,7 @@ export const timelineData = [
   {
     title: "Mar 2024 - Jan 2026",
     content: (
-      <div key="2024">
+      <div key="2024" id="yotpo" className="scroll-mt-40">
         <h2 className="mb-8 text-xl md:text-1xl font-bold text-zinc-800 dark:text-zinc-100 ">
           Web Customization Developer
           <Link href="https://www.yotpo.com/" target="_blank">
@@ -588,7 +602,7 @@ export const timelineData = [
   {
     title: "Feb 2022 - Jan 2024",
     content: (
-      <div key="2022">
+      <div key="2022" id="proweaver" className="scroll-mt-40">
         <h2 className="mb-8 text-xl md:text-1xl font-bold text-zinc-800 dark:text-zinc-100 ">
           Web Developer ll
           <Link href="https://www.proweaver.com/" target="_blank">
@@ -621,7 +635,7 @@ export const timelineData = [
   {
     title: "Nov 2017 - Mar 2022",
     content: (
-      <div key="2017">
+      <div key="2017" id="pmaxglobal" className="scroll-mt-40">
         <h2 className="mb-8 text-xl md:text-1xl font-bold text-zinc-800 dark:text-zinc-100 ">
           Informatics Analyst l
           <Link

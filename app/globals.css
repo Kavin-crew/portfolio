@@ -1,141 +1,140 @@
 @import "tailwindcss";
 
-/* 
---TYPOGRAPHY
-
-FONT SIZE SYSTEM (px)
-12px → text-xs
-14px → text-sm
-16px → text-base
-18px → text-lg
-20px → text-xl
-24px → text-2xl
-30px → text-3xl
-36px → text-4xl
-
-Letter-spacing: 
--0.5px
-0.5px
-line-height: 1
-             1.6
-font-weight: 400
-Medium:      500
-Semi-Bold:   600
-Bold:        700
-
---COLORS
-
-Main color: #8F76F3 - violet-400
-Tint/Lighter:
-
-Shade/Darker:
-Accent color:
-Grey color: 
-
-Heading - #2a2627 - text-zinc-800
-text - #52525c - text-zinc-600
-icon: fill-violet-600
-      group-hover:fill-violet-700
-
-Dark mode:
-Heading - #f5f4f4 - text-zinc-100
-text - #9f9fa9 - text-zinc-400
-icon: fill-violet-500
-      group-hover:fill-violet-600
-
-Grey color:
-
---SHADOWS
-box-shadow: 
---BORDER RADIUS
-
---Breakpoints
-sm - 640px
-md - 768px
-lg - 1024px
-xl - 1280px
-2xl - 1536px
-
---WHITESPACE
-SPACING SYSTEM 
-2px   → 0.5
-4px   → 1
-8px   → 2
-12px  → 3
-16px  → 4
-24px  → 6
-32px  → 8
-48px  → 12
-64px  → 16
-80px  → 20
-96px  → 24
-128px → 32
-*/
-
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #101010;
-  --foreground: #efefef;
+  --bg-page: #fcfcfc;
+  --bg-gradient: linear-gradient(
+    90deg,
+    rgb(220, 210, 255) 0%,
+    rgb(195, 174, 255) 100%
+  );
+
+  --text-heading: #0b0809;
+  --text-body: #51515b;
+  --text-muted: #71717a;
+  --accent-primary: #7f22fe;
+
+  --icon-primary: #32096e;
+  --icon-border: #a57ffe;
+  --icon-bg: #c4aeff;
+
+  --btn-primary-bg: #560fae;
+  --btn-primary-text: #fff;
+  --btn-primary-hover: #4d0d9b;
+
+  --btn-sec-border: #e7e3e4;
+  --btn-sec-bg: #fff;
+  --btn-sec-text: #0b0809;
+  --btn-sec-hover: #f6f5f5;
+  --btn-sec-active: #e7e3e4;
+
+  --card-bg: #7f22fe;
+  --card-text: #fff;
+  --card-border: #a57ffe;
+  --card-shadow:
+    0 0 0 1px #a57ffe,
+    0px 1px 3px 0px color-mix(in oklab, #0b0809 10%, transparent),
+    0px 1px 2px -1px color-mix(in oklab, #0b0809 10%, transparent);
+
+  --card-sec-bg: #a57ffe;
+  --card-sec-text: #fff;
+  --card-sec-border: #8c4bfd;
+  --card-sec-shadow:
+    0 0 0 1px #8c4bfd,
+    0px 1px 3px 0px color-mix(in oklab, #0b0809 10%, transparent),
+    0px 1px 2px -1px color-mix(in oklab, #0b0809 10%, transparent);
+
+  --box-border: #0b080912;
+  --box-bg: #fff;
+  --box-shadow: 0 0 0 1px #0b080912;
+  --box-text: #595861;
 }
 
-/* * {
-  transition: background-color 0.2s ease, color 0.2s ease;
-} */
+.dark {
+  --bg-page: #09090b;
+
+  --text-heading: #fff;
+  --text-body: #d7d3d4;
+  --text-muted: #a2a2ad;
+  --accent-primary: #9245ff;
+
+  --icon-primary: #fff;
+  --icon-border: #a57ffe;
+  --icon-bg: #7f22fe;
+
+  --btn-primary-bg: #4f01bc;
+  --btn-primary-text: #fff;
+  --btn-primary-hover: #3b0a77;
+
+  --btn-sec-border: #3f3f46;
+  --btn-sec-text: #fff;
+  --btn-sec-bg: #18181b;
+  --btn-sec-hover: #292526;
+  --btn-sec-active: #0b0809;
+
+  --box-border: #fcfcfc1f;
+  --box-bg: #1b1718;
+  --box-shadow:
+    0 0 0 1px color-mix(in oklch, oklch(0.99 0 0) 12%, transparent),
+    0 0 0 0 transparent;
+  --box-text: #a2a2ad;
+}
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-
-  --text-h1: clamp(2.25rem, 3vw + 1rem, 4rem); /* 36–64px */
-  --text-h2: clamp(1.875rem, 2vw + 1rem, 3rem); /* 30–48px */
-  --text-h3: clamp(1.5rem, 1.25vw + 1rem, 2.25rem); /* 24–36px */
-  --text-h4: clamp(1.25rem, 0.75vw + 1rem, 1.75rem); /* 20–28px */
-
-  --text-body-lg: clamp(1.125rem, 0.25vw + 1rem, 1.25rem); /* 18–20px */
-  --text-body: clamp(1rem, 0.25vw + 0.95rem, 1.125rem); /* 16–18px */
-
+  --text-fs-h1: clamp(2.25rem, 3vw + 1rem, 4rem); /* 36–64px */
+  --text-fs-h2: clamp(1.875rem, 2vw + 1rem, 3rem); /* 30–48px */
+  --text-fs-h3: clamp(1.5rem, 1.25vw + 1rem, 2.25rem); /* 24–36px */
+  --text-fs-h4: clamp(1.25rem, 0.75vw + 1rem, 1.75rem); /* 20–28px */
+  --text-fs-body-lg: clamp(1.125rem, 0.25vw + 1rem, 1.25rem); /* 18–20px */
+  --text-fs-body: clamp(1rem, 0.25vw + 0.95rem, 1.125rem); /* 16–18px */
   --text-small: 0.875rem; /* 14px */
+  --text-extra-sm: 0.75rem; /* 12px */
   --text-button: clamp(0.9375rem, 0.15vw + 0.9rem, 1rem); /* 15–16px */
 
-  --bg-light-section: #f7f7f7;
-  --bg-dark-section: #101010;
+  --color-page: var(--bg-page);
+  --bg-gradient: var(--bg-gradient);
 
-  --text-light-purple: #7f22fe;
-  --bg-light-purple: #7f22fe;
+  --color-heading: var(--text-heading);
+  --color-body: var(--text-body);
+  --color-muted: var(--text-muted);
+  --color-accent: var(--accent-primary);
 
-  --text-light-grey-heading: #27272a;
-  --text-light-grey: #52525c;
+  /* icon */
+  --icon-primary: var(--icon-primary);
+  --icon-border: var(--icon-border);
+  --icon-bg: var(--icon-bg);
 
-  /* dark-mode */
-  --text-dark-purple: #8e51ff;
-  --bg-dark-purple: #8e51ff;
+  /* button primary */
+  --color-btn-primary: var(--btn-primary-bg);
+  --color-btn-text: var(--btn-primary-text);
+  --color-btn-primary-hover: var(--btn-primary-hover);
 
-  --text-dark-grey-heading: #f4f4f5;
-  --text-dark-grey: #e4e4e7;
-  --text-dark-grey: #d4d4d8;
+  /* button secondary */
+  --color-btn-sec-border: var(--btn-sec-border);
+  --color-btn-sec-bg: var(--btn-sec-bg);
+  --color-btn-sec-text: var(--btn-sec-text);
+  --color-btn-sec-hover: var(--btn-sec-hover);
+  --color-btn-sec-active: var(--btn-sec-active);
 
-  /* COLORS
+  /* card primary */
+  --card-bg: var(--card-bg);
+  --card-text: var(--card-text);
+  --card-border: var(--card-border);
+  --card-shadow: var(--card-shadow);
 
-Main color: #8F76F3 - violet-400
-Tint/Lighter:
+  /* card secondary */
+  --card-sec-bg: var(--card-sec-bg);
+  --card-sec-text: var(--card-sec-text);
+  --card-sec-border: var(--card-sec-border);
+  --card-sec-shadow: var(--card-sec-shadow);
 
-Shade/Darker:
-Accent color:
-Grey color: 
+  /* box or container */
+  --box-border: var(--box-border);
+  --box-bg: var(--box-bg);
+  --box-shadow: var(--box-sec-shadow);
+  --box-text: var(--box-text);
 
-Heading - #2a2627 - text-zinc-800
-text - #52525c - text-zinc-600
-icon: fill-violet-600
-      group-hover:fill-violet-700
-
-Dark mode:
-Heading - #f5f4f4 - text-zinc-100
-text - #9f9fa9 - text-zinc-400
-icon: fill-violet-500
-      group-hover:fill-violet-600 */
   --shadow-input:
     0px 2px 3px -1px rgba(0, 0, 0, 0.1), 0px 1px 0px 0px rgba(25, 28, 33, 0.02),
     0px 0px 0px 1px rgba(25, 28, 33, 0.08);
@@ -170,12 +169,6 @@ icon: fill-violet-500
   }
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #18181b;
-    --foreground: #ededed;
-  }
-}
 @layer utilities {
   .icon-filter {
     filter: brightness(0) saturate(100%) invert(16%) sepia(78%) saturate(7301%)
@@ -194,7 +187,12 @@ icon: fill-violet-500
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-size: var(--text-body);
+  background: var(--color-page);
+  color: var(--text-body);
+  font-size: var(--text-fs-body);
+}
+
+a,
+svg {
+  transition: all 0.3s ease;
 }

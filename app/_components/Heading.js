@@ -1,8 +1,8 @@
 const levelStyles = {
-  h1: "text-h1 font-bold text-(--text-light-grey-heading) dark:text-(--text-dark-grey-heading)",
-  h2: "text-h2 font-bold",
-  h3: "text-lg font-semibold",
-  h4: "text-base font-semibold",
+  h1: "text-fs-h1 font-bold text-(--color-heading)",
+  h2: "text-fs-h2 font-bold",
+  h3: "text-fs-lg font-semibold",
+  h4: "text-fs-base font-semibold",
 };
 
 export default function Heading({

@@ -14,6 +14,7 @@ import {
 import { useState } from "react";
 import { navItems } from "@/app/_data/navContent";
 import ThemeToggle from "@/app/_components/ThemeToggle";
+import Button from "@/app/_components/Button";
 
 export function NavbarDemo() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -50,20 +51,14 @@ export function NavbarDemo() {
                 key={`mobile-link-${idx}`}
                 href={item.link}
                 onClick={() => setIsMobileMenuOpen(false)}
-                className="relative text-neutral-600 dark:text-neutral-300 flex items-center gap-4 px-4 py-2 hover:bg-neutral-200 dark:hover:bg-neutral-800 rounded-md transition-colors"
+                className="relative flex items-center gap-4 px-4 py-2 text-neutral-600 dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-800 rounded-md transition-colors w-full"
               >
                 <span className="inline-block">{item.icon}</span>
                 <span className="inline-block">{item.name}</span>
               </Link>
             ))}
             <div className="flex w-full flex-col gap-4">
-              <NavbarButton
-                onClick={() => setIsMobileMenuOpen(false)}
-                variant="primary"
-                className="w-full"
-              >
-                Download Resume
-              </NavbarButton>
+              <Button href="#">Download Resume</Button>
             </div>
           </MobileNavMenu>
         </MobileNav>

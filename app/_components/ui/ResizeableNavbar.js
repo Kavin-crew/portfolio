@@ -146,7 +146,7 @@ export function MobileNavMenu({ children, className, isOpen, onClose }) {
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           className={cn(
-            "absolute inset-x-0 top-16 z-50 flex w-full flex-col items-start justify-start gap-4 rounded-lg bg-white px-4 py-8 shadow-[0_0_24px_rgba(34,42,53,0.06),0_1px_1px_rgba(0,0,0,0.05),0_0_0_1px_rgba(34,42,53,0.04),0_0_4px_rgba(34,42,53,0.08),0_16px_68px_rgba(47,48,55,0.05),0_1px_0_rgba(255,255,255,0.1)_inset] dark:bg-neutral-950",
+            `absolute inset-x-0 top-16 z-50 flex w-full flex-col items-start justify-start gap-4 rounded-lg bg-(--color-section-alt) px-4 py-8 shadow-[0_0_24px_rgba(34,42,53,0.06),0_1px_1px_rgba(0,0,0,0.05),0_0_0_1px_rgba(34,42,53,0.04),0_0_4px_rgba(34,42,53,0.08),0_16px_68px_rgba(47,48,55,0.05),0_1px_0_rgba(255,255,255,0.1)_inset]`,
             className,
           )}
         >
@@ -160,12 +160,12 @@ export function MobileNavMenu({ children, className, isOpen, onClose }) {
 export function MobileNavToggle({ isOpen, onClick }) {
   return isOpen ? (
     <XMarkIcon
-      className="text-black dark:text-white w-6 h-6"
+      className="text-black dark:text-white w-6 h-6 cursor-pointer"
       onClick={onClick}
     />
   ) : (
     <Bars4Icon
-      className="text-black dark:text-white w-6 h-6"
+      className="text-black dark:text-white w-6 h-6 cursor-pointer"
       onClick={onClick}
     />
   );
@@ -212,7 +212,7 @@ export const NavbarButton = ({
   ...props
 }) => {
   const baseStyles =
-    "px-4 py-2 rounded-md bg-white button bg-white text-black text-sm font-bold relative cursor-pointer hover:-translate-y-0.5 transition duration-200 inline-block text-center";
+    "px-4 py-2 rounded-full bg-(--color-btn-primary) button text-white text-sm font-bold relative cursor-pointer hover:-translate-y-0.5 transition duration-200 inline-block text-center";
 
   const variantStyles = {
     primary:

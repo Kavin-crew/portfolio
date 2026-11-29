@@ -308,7 +308,7 @@ export function CrowdCanvas({
     <canvas
       ref={canvasRef}
       aria-hidden="true"
-      className={`pointer-events-none block h-50 md:h-120 w-full ${className}`}
+      className={`pointer-events-none block h-45 md:h-70 w-full ${className}`}
     />
   );
 }

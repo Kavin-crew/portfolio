@@ -11,13 +11,13 @@ export const AuroraBackground = ({
   return (
     <section
       className={cn(
-        "transition-bg relative block lg:flex min-h-dvh flex-col items-center justify-center bg-(--bg-light-section) text-slate-950 dark:bg-zinc-900",
+        "transition-bg relative block lg:flex min-h-dvh flex-col items-center justify-center bg-(--bg-page)",
         className,
       )}
       {...props}
     >
       <div
-        className="absolute inset-0 overflow-hidden"
+        className="absolute inset-0 overflow-hidden hidden md:block"
         style={{
           "--aurora":
             "repeating-linear-gradient(100deg,#3b82f6_10%,#a5b4fc_15%,#93c5fd_20%,#ddd6fe_25%,#60a5fa_30%)",

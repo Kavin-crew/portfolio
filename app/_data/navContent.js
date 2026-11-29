@@ -7,8 +7,7 @@ import {
   ArrowTrendingUpIcon,
 } from "@heroicons/react/24/solid";
 
-const iconClass =
-  "h-4 w-4 fill-violet-600 transition hover:fill-violet-700 dark:fill-violet-400 dark:hover:fill-violet-500";
+const iconClass = "h-4 w-4 fill-(--color-icon) transition";
 
 export const ICONS = {
   userIcon: <UserIcon className={iconClass} />,

@@ -1,13 +1,16 @@
 import { Inter } from "next/font/google";
 import { NavbarDemo } from "@/app/_components/Navbar";
 import { ThemeProvider } from "next-themes";
-import { Toaster } from "react-hot-toast";
+import "@fortawesome/fontawesome-svg-core/styles.css";
+import { config } from "@fortawesome/fontawesome-svg-core";
 import "./globals.css";
+
+config.autoAddCss = false;
 
 const inter = Inter({
   subsets: ["latin"],
   display: "swap",
-  weight: ["400", "700"],
+  weight: ["400", "500", "600", "700", "800", "900"],
 });
 
 const siteUrl = "https://kavin-abregana.vercel.app";
@@ -80,10 +83,7 @@ export default function RootLayout({ children }) {
       <body className={`${inter.className} antialiased min-h-screen`}>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
           <NavbarDemo />
-          <main className="w-full">
-            {children}
-            {/* <Toaster position="top-right" /> */}
-          </main>
+          <main className="w-full">{children}</main>
         </ThemeProvider>
       </body>
     </html>
