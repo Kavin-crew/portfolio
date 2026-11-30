@@ -13,15 +13,16 @@
   --text-heading: #0b0809;
   --text-body: #51515b;
   --text-muted: #71717a;
-  --accent-primary: #7f22fe;
+  --accent-primary: #4f01bc;
 
   --icon-primary: #32096e;
   --icon-border: #a57ffe;
   --icon-bg: #c4aeff;
 
-  --btn-primary-bg: #560fae;
+  --btn-primary-bg: #4f01bc;
   --btn-primary-text: #fff;
-  --btn-primary-hover: #4d0d9b;
+  --btn-primary-hover: #7314e9;
+  --btn-primary-active: #6011c4;
 
   --btn-sec-border: #e7e3e4;
   --btn-sec-bg: #fff;
@@ -57,15 +58,11 @@
   --text-heading: #fff;
   --text-body: #d7d3d4;
   --text-muted: #a2a2ad;
-  --accent-primary: #9245ff;
+  --accent-primary: #cca8ff;
 
   --icon-primary: #fff;
   --icon-border: #a57ffe;
-  --icon-bg: #7f22fe;
-
-  --btn-primary-bg: #4f01bc;
-  --btn-primary-text: #fff;
-  --btn-primary-hover: #3b0a77;
+  --icon-bg: #4f01bc;
 
   --btn-sec-border: #3f3f46;
   --btn-sec-text: #fff;
@@ -170,6 +167,14 @@
 }
 
 @layer utilities {
+  .bg-lavender-glow {
+    background-image: linear-gradient(
+      90deg,
+      rgb(220, 210, 255) 0%,
+      rgb(195, 174, 255) 100%
+    );
+  }
+
   .icon-filter {
     filter: brightness(0) saturate(100%) invert(16%) sepia(78%) saturate(7301%)
       hue-rotate(270deg) brightness(86%) contrast(116%);

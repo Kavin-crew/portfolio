@@ -51,13 +51,13 @@ export function NavbarDemo() {
                 key={`mobile-link-${idx}`}
                 href={item.link}
                 onClick={() => setIsMobileMenuOpen(false)}
-                className="relative flex items-center gap-4 px-4 py-2 text-neutral-600 dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-800 rounded-md transition-colors w-full"
+                className="relative flex items-center gap-4 p-3 text-neutral-600 dark:text-neutral-300 hover:bg-[#C4AEFF]/40 dark:hover:bg-(--icon-bg)/70 rounded-md transition-colors w-full"
               >
                 <span className="inline-block">{item.icon}</span>
                 <span className="inline-block">{item.name}</span>
               </Link>
             ))}
-            <div className="flex w-full flex-col gap-4">
+            <div className="flex mx-auto w-[calc(100%-24px)] flex-col gap-4">
               <Button href="#">Download Resume</Button>
             </div>
           </MobileNavMenu>

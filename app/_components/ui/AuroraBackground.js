@@ -11,7 +11,7 @@ export const AuroraBackground = ({
   return (
     <section
       className={cn(
-        "transition-bg relative block lg:flex min-h-dvh flex-col items-center justify-center bg-(--bg-page)",
+        "transition-bg relative block lg:flex md:min-h-dvh flex-col items-center justify-center bg-page",
         className,
       )}
       {...props}

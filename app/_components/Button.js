@@ -11,7 +11,7 @@ export default function Button({
 
   const variants = {
     primary:
-      "bg-(--color-btn-primary) border-(--color-btn-primary) hover:bg-(--color-btn-primary-hover) text-(--color-btn-text) shadow-[0_4px_20px_-2px_rgba(127,34,254,0.05)] hover:shadow-[0_6px_28px_0px_rgba(127,34,254,0.25)]",
+      "bg-(--color-btn-primary) border-(--color-btn-primary) hover:bg-(--color-btn-primary-hover) text-(--color-btn-text) shadow-[0_4px_20px_-2px_rgba(127,34,254,0.05)] hover:shadow-[0_6px_28px_0px_rgba(127,34,254,0.25)] active:bg-(--btn-primary-active)",
     secondary:
       "bg-(--color-btn-sec-bg) border-(--color-btn-sec-border) hover:bg-(--color-btn-sec-hover) text-(--color-btn-sec-text)",
   };

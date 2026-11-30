@@ -146,7 +146,7 @@ export function MobileNavMenu({ children, className, isOpen, onClose }) {
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           className={cn(
-            `absolute inset-x-0 top-16 z-50 flex w-full flex-col items-start justify-start gap-4 rounded-lg bg-(--color-section-alt) px-4 py-8 shadow-[0_0_24px_rgba(34,42,53,0.06),0_1px_1px_rgba(0,0,0,0.05),0_0_0_1px_rgba(34,42,53,0.04),0_0_4px_rgba(34,42,53,0.08),0_16px_68px_rgba(47,48,55,0.05),0_1px_0_rgba(255,255,255,0.1)_inset]`,
+            `absolute inset-x-0 top-16 z-50 flex w-full flex-col items-start justify-start gap-4 rounded-2xl px-4 py-8 bg-white dark:bg-black shadow-[0_0_24px_rgba(34,42,53,0.06),0_1px_1px_rgba(0,0,0,0.05),0_0_0_1px_rgba(34,42,53,0.04),0_0_4px_rgba(34,42,53,0.08),0_16px_68px_rgba(47,48,55,0.05),0_1px_0_rgba(255,255,255,0.1)_inset]`,
             className,
           )}
         >
@@ -175,7 +175,7 @@ export function NavbarLogo() {
   return (
     <Link
       href="/"
-      className="relative z-20 mr-4 flex items-center space-x-2 pr-2 pl-2 lg:pl-0 py-1 text-sm font-normal text-zinc-600 hover:text-zinc-100 dark:text-neutral-300"
+      className="relative z-20 mr-4 flex items-center space-x-2 pr-2 pl-2 lg:pl-0 py-1 text-sm font-normal text-body"
     >
       <Image
         src="https://avatars.githubusercontent.com/u/129659804?v=4"
@@ -183,9 +183,7 @@ export function NavbarLogo() {
         width={30}
         height={30}
       />
-      <span className="font-medium text-zinc-600 dark:text-neutral-200 transition duration-300">
-        Kavin A.
-      </span>
+      <span className="font-medium  transition duration-300">Kavin A.</span>
     </Link>
   );
 }
