@@ -2,25 +2,17 @@ import React from "react";
 import { AlertTriangle, Wrench, CheckCircle2 } from "lucide-react";
 import HeadingSecondary from "@/app/_components/HeadingSecondary";
 import Paragraph from "@/app/_components/Paragraph";
+import Heading from "./Heading";
 
 const caseStudies = [
   {
     title: "Preventing Costly Downtime",
     problem:
-      "Routine plugin updates break site layouts and mobile menus, causing visitor frustration and lost leads.",
+      "Routine plugin updates, break site layouts and contact forms, causing visitor frustration and lost leads.",
     solution:
       "Implemented staging environments, automated backups, and proactive compatibility checks before live deployment.",
     result:
       "Achieved a 99% uptime record across 11+ managed sites, eliminating emergency repair costs.",
-  },
-  {
-    title: "Speed & Mobile Conversion",
-    problem:
-      "Slow-loading pages and rigid mobile layouts cause high bounce rates and missed customer inquiries.",
-    solution:
-      "Audited Core Web Vitals, compressed oversized media, cleaned up script bloat, and implemented fluid responsive units.",
-    result:
-      "Delivered faster load times and passed mobile usability checks, improving visitor engagement and conversion readiness.",
   },
   {
     title: "Boosting E-Commerce Trust",
@@ -37,60 +29,63 @@ export default function BusinessImpactSection() {
   return (
     <section
       id="business-impact"
-      className="relative bg-(--bg-light-section) dark:bg-(--bg-dark-section) mx-auto pb-32 pt-32 px-4 md:px-8 lg:pb-32 transition duration-300"
+      className="relative bg-(--bg-light-section) dark:bg-(--bg-dark-section)  transition duration-300"
     >
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-7xl mx-auto py-20 md:py-30 px-4 md:px-8 lg:pb-32">
         {/* Problem -> Solution -> Result Case Study Cards */}
         <div id="how-i-help" className="scroll-mt-24">
           <div className="mb-10">
-            <HeadingSecondary>How I help your business</HeadingSecondary>
-            <Paragraph>
+            <Heading as="h2">How I help your business</Heading>
+            <Paragraph className="mt-6">
               Real technical problems solved—and the measurable impact delivered
               for clients and teams.
             </Paragraph>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             {caseStudies.map((study, index) => (
               <div
                 key={index}
-                className="flex flex-col justify-between p-6 sm:p-7 rounded-2xl dark:border dark:border-white/10 dark:backdrop-blur-sm ring-1 shadow-zinc-800/5 ring-zinc-100 dark:ring-0 border border-transparent transition duration-300 shadow-lg"
+                className="flex flex-col justify-between p-6 sm:p-7 rounded-2xl bg-(--box-bg) shadow-(--box-shadow) transition duration-300"
               >
                 <div>
-                  <h3 className="text-xl font-semibold text-(--text-light-grey-heading) dark:text-(--text-dark-grey-heading) pb-4 mb-5 border-b border-zinc-200/40">
+                  <Heading
+                    as="h3"
+                    className="mb-4 pb-4 border-b border-zinc-100  dark:border-zinc-700/40"
+                  >
                     {study.title}
-                  </h3>
+                  </Heading>
 
                   {/* The Problem */}
                   <div className="mb-5">
-                    <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-rose-400 mb-1.5">
+                    <div className="flex items-center gap-2 text-xs font-semibold tracking-wider text-(--text-danger) mb-1.5 py-1.5 px-3 rounded-full bg-(--bg-danger) border border-danger-border w-fit">
                       <AlertTriangle className="w-3.5 h-3.5" />
                       <span>The Problem</span>
                     </div>
-                    <p className="text-sm text-(--text-light-grey) dark:text-(--text-dark-grey) leading-relaxed">
+                    <p className="text-sm text-(--box-text) leading-relaxed">
                       {study.problem}
                     </p>
                   </div>
 
                   {/* My Solution */}
                   <div className="mb-5">
-                    <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-sky-400 mb-1.5">
+                    <div className="flex items-center  gap-2 text-xs font-semibold tracking-wider text-(--text-info) mb-1.5 py-1.5 px-3 rounded-full bg-(--bg-info) border border-info-border w-fit">
                       <Wrench className="w-3.5 h-3.5" />
                       <span>My Solution</span>
                     </div>
-                    <p className="text-sm text-(--text-light-grey) dark:text-(--text-dark-grey) leading-relaxed">
+                    <p className="text-sm text-(--box-text) leading-relaxed">
                       {study.solution}
                     </p>
                   </div>
                 </div>
 
                 {/* Business Result */}
-                <div className="pt-4 border-t border-zinc-200/40">
-                  <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-emerald-400 mb-1.5">
+                <div className="pt-4 border-t border-zinc-100  dark:border-zinc-700/40">
+                  <div className="flex items-center gap-2 text-xs font-semibold tracking-wider text-(--text-success) mb-1.5 py-1.5 px-3 rounded-full bg-(--bg-success) border border-success-border w-fit">
                     <CheckCircle2 className="w-3.5 h-3.5" />
                     <span>Business Result</span>
                   </div>
-                  <p className="text-sm text-(--text-light-grey) dark:text-(--text-dark-grey) font-medium leading-relaxed">
+                  <p className="text-sm text-(--box-text) leading-relaxed">
                     {study.result}
                   </p>
                 </div>

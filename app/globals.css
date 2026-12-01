@@ -50,6 +50,18 @@
   --box-bg: #fff;
   --box-shadow: 0 0 0 1px #0b080912;
   --box-text: #595861;
+
+  --bg-success: #a2ebe4;
+  --text-success: #092629;
+  --color-success-border: #3dc1bf;
+
+  --bg-info: #b8e5ff;
+  --text-info: #062e4b;
+  --color-info-border: #3abeff;
+
+  --bg-danger: #fec1cc;
+  --text-danger: #4e010f;
+  --color-danger-border: #ff5d78;
 }
 
 .dark {
@@ -76,6 +88,18 @@
     0 0 0 1px color-mix(in oklch, oklch(0.99 0 0) 12%, transparent),
     0 0 0 0 transparent;
   --box-text: #a2a2ad;
+
+  --bg-success: #092629;
+  --text-success: #a2ebe4;
+  --color-success-border: #19676a;
+
+  --bg-info: #062e4b;
+  --text-info: #b8e5ff;
+  --color-info-border: #0168a7;
+
+  --bg-danger: #4e010f;
+  --text-danger: #fec1cc;
+  --color-danger-border: #d90529;
 }
 
 @theme inline {
@@ -131,6 +155,18 @@
   --box-bg: var(--box-bg);
   --box-shadow: var(--box-sec-shadow);
   --box-text: var(--box-text);
+
+  --bg-success: var(--bg-success);
+  --text-success: var(--text-success);
+  --color-success-border: var(--color-success-border);
+
+  --bg-info: var(--bg-info);
+  --text-info: var(--text-info);
+  --color-info-border: var(--color-info-border);
+
+  --bg-danger: var(--bg-danger);
+  --text-danger: var(--text-danger);
+  --color-danger-border: var(--color-danger-border);
 
   --shadow-input:
     0px 2px 3px -1px rgba(0, 0, 0, 0.1), 0px 1px 0px 0px rgba(25, 28, 33, 0.02),
@@ -200,4 +236,7 @@ body {
 a,
 svg {
   transition: all 0.3s ease;
+}
+nav a:hover span:not(.logo) {
+  color: #fff;
 }

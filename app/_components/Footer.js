@@ -9,9 +9,9 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-zinc-100 dark:border-zinc-700/40 bg-page overflow-hidden">
+    <footer className="border-t border-zinc-100 dark:border-zinc-700/40 bg-page overflow-hidden pt-20 lg:pt-30">
       <div
-        className="block md:flex gap-20 mx-auto max-w-7xl px-6 py-12 lg:px-8 relative z-10 scroll-mt-30"
+        className="block md:flex gap-20 mx-auto max-w-7xl px-4 lg:px-8 relative z-10 scroll-mt-30"
         id="contact"
       >
         <div className="md:w-4/6 w-full">

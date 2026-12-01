@@ -1,6 +1,7 @@
 import { Inter } from "next/font/google";
 import { NavbarDemo } from "@/app/_components/Navbar";
 import { ThemeProvider } from "next-themes";
+import Footer from "@/app/_components/Footer";
 import "@fortawesome/fontawesome-svg-core/styles.css";
 import { config } from "@fortawesome/fontawesome-svg-core";
 import "./globals.css";
@@ -84,6 +85,7 @@ export default function RootLayout({ children }) {
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
           <NavbarDemo />
           <main className="w-full">{children}</main>
+          <Footer />
         </ThemeProvider>
       </body>
     </html>

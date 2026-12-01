@@ -89,7 +89,7 @@ export function NavItems({ items, className, onItemClick }) {
           {hovered === idx && (
             <motion.div
               layoutId="hovered"
-              className="absolute inset-0 h-full w-full rounded-full bg-violet-400 dark:bg-violet-300"
+              className="absolute inset-0 h-full w-full rounded-full bg-(--color-btn-primary) hover:bg-(--color-btn-primary-hover) text-(--color-btn-text) hover:shadow-[0_6px_28px_0px_rgba(127,34,254,0.25)] active:bg-(--btn-primary-active)"
             />
           )}
           <Link
@@ -183,7 +183,7 @@ export function NavbarLogo() {
         width={30}
         height={30}
       />
-      <span className="font-medium  transition duration-300">Kavin A.</span>
+      <span className="font-medium transition duration-300 logo">Kavin</span>
     </Link>
   );
 }
