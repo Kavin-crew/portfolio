@@ -35,14 +35,14 @@ export const navItems = [
     link: "/achievements",
     icon: ICONS.trophyIcon,
   },
-  {
-    name: "Projects",
-    link: "/projects",
-    icon: ICONS.codeBracketIcon,
-  },
+  // {
+  //   name: "Projects",
+  //   link: "/projects",
+  //   icon: ICONS.codeBracketIcon,
+  // },
   {
     name: "Contact",
-    link: "/#contact",
+    link: "#contact",
     icon: ICONS.phoneIcon,
   },
 ];

@@ -1,7 +1,7 @@
 const levelStyles = {
   h1: "text-fs-h1 font-bold",
   h2: "text-fs-h2 font-bold",
-  h3: "text-fs-lg font-semibold",
+  h3: "text-fs-h3 font-semibold",
   h4: "text-fs-base font-semibold",
 };
 
