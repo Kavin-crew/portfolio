@@ -76,11 +76,14 @@ export function Hero() {
             uptime—delivering measurable speed and growth from day one.
           </Paragraph>
           <div className="flex flex-wrap items-center justify-center gap-4">
-            <Button href="/#business-impact">
-              See How I Help Businesses Grow
+            <Button href="mailto:abreganakavin@gmail.com?subject=Project%discussion">
+              Let&apos;s discuss your project
             </Button>
-            <Button href="/#contact" variant="secondary">
-              Let’s Work Together
+            <Button
+              href="mailto:abreganakavin@gmail.com?subject=WordPress%20test%20project"
+              variant="secondary"
+            >
+              Send me a trial project
             </Button>
           </div>
         </div>

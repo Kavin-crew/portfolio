@@ -64,7 +64,7 @@ export default function Footer() {
             </ul>
           </div>
           <Paragraph className="mb-0! mt-8 text-small">
-            &copy; {currentYear} Kavin A. All rights reserved.
+            &copy; {currentYear} Kavin Abregana. All rights reserved.
           </Paragraph>
         </aside>
       </div>

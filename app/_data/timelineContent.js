@@ -4,6 +4,7 @@ import HeadingTertiary from "@/app/_components/HeadingTertiary";
 import Paragraph from "@/app/_components/Paragraph";
 import { ThreeDMarquee } from "@/app/_components/ui//3d-marquee";
 import Image from "next/image";
+import Compare from "../_components/Compare";
 
 // Timeline images
 export const workScreenshot = [
@@ -491,7 +492,7 @@ export const timelineData = [
   {
     title: "May 2026 - Present",
     content: (
-      <div key="present" id="cybermonx" className="scroll-mt-40">
+      <div key="present" id="cybermonx" className="scroll-mt-45">
         <h2 className="mb-8 text-xl md:text-1xl font-bold text-zinc-800 dark:text-zinc-100 ">
           Part-time Web Customization
           <Link href="https://monx.team/" target="_blank">
@@ -502,24 +503,54 @@ export const timelineData = [
           </Link>
         </h2>
         <Paragraph>
-          Focusing on building, optimizing, and maintaining WordPress websites
-          using Elementor. Managed hosting environments across platforms like
-          Hostinger and Cloudways, ensuring reliable performance and smooth
-          deployments. Handled ongoing site improvements, documentation, and
-          troubleshooting to deliver fast, secure, and user-friendly web
-          experiences.
+          Managing and improving multiple company websites while supporting
+          digital marketing and business operations. My responsibilities span
+          WordPress development, website maintenance, hosting management, lead
+          generation forms, security improvements, and marketing design.
+        </Paragraph>
+
+        <Paragraph>
+          <span className="block font-semibold">01 — CEO Website Redesign</span>{" "}
+          Coordinated with executives, gathered assets, created initial mockups,
+          and developed the approved design into a responsive WordPress website
+          using Elementor.
+        </Paragraph>
+        <Paragraph>
+          <span className="block font-semibold">
+            02 — Website Management & Security
+          </span>{" "}
+          Maintained multiple subdomains, updated content, fixed layouts,
+          managed WordPress updates, and addressed security vulnerabilities.
+        </Paragraph>
+        <Paragraph>
+          <span className="block font-semibold">
+            03 — Lead Generation & Marketing
+          </span>{" "}
+          Designed and configured Zoho Forms for lead collection and campaigns,
+          and created promotional graphics for F&B brands using Canva.
         </Paragraph>
 
         <Link
           href="https://wordpress-1563545-6653705.cloudwaysapps.com/"
           target="_blank"
         >
-          <Image
+          {/* <Image
             src="https://res.cloudinary.com/kavin-crew/image/upload/v1795843605/portfolio-images/Stefano-Pasarello-_-The-Tax-Polyglot-11-28-2026_10_53_AM-mockup_d4delh.webp"
             width="822"
             height="500"
             alt="Personal branding website of Stefano Pasarello in laptop and mobile view"
             className="rounded-2xl"
+          /> */}
+          <Compare
+            firstImage="https://res.cloudinary.com/kavin-crew/image/upload/v1796225689/portfolio-images/stefano-pasarello-old-site_h4ps5e.webp"
+            secondImage="https://res.cloudinary.com/kavin-crew/image/upload/v1796225689/portfolio-images/stefano-pasarello-new-site_ruk1i9.webp"
+            firstLabel="Old site"
+            secondLabel="New site"
+            alt1="Current Stefano Passarello site"
+            alt2="Redesigned Tax Polyglot site"
+            autoplay={false}
+            slideMode="hover"
+            priority
           />
         </Link>
       </div>
@@ -554,7 +585,7 @@ export const timelineData = [
   {
     title: "Mar 2024 - Jan 2026",
     content: (
-      <div key="2024" id="yotpo" className="scroll-mt-40">
+      <div key="2024" id="yotpo" className="scroll-mt-45">
         <h2 className="mb-8 text-xl md:text-1xl font-bold text-zinc-800 dark:text-zinc-100 ">
           Web Customization Developer
           <Link href="https://www.yotpo.com/" target="_blank">
@@ -602,7 +633,7 @@ export const timelineData = [
   {
     title: "Feb 2022 - Jan 2024",
     content: (
-      <div key="2022" id="proweaver" className="scroll-mt-40">
+      <div key="2022" id="proweaver" className="scroll-mt-45">
         <h2 className="mb-8 text-xl md:text-1xl font-bold text-zinc-800 dark:text-zinc-100 ">
           Web Developer ll
           <Link href="https://www.proweaver.com/" target="_blank">
@@ -635,7 +666,7 @@ export const timelineData = [
   {
     title: "Nov 2017 - Mar 2022",
     content: (
-      <div key="2017" id="pmaxglobal" className="scroll-mt-40">
+      <div key="2017" id="pmaxglobal" className="scroll-mt-45">
         <h2 className="mb-8 text-xl md:text-1xl font-bold text-zinc-800 dark:text-zinc-100 ">
           Informatics Analyst l
           <Link

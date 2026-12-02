@@ -20,8 +20,11 @@ import {
 } from "lucide-react";
 import Heading from "@/app/_components/Heading";
 import Paragraph from "@/app/_components/Paragraph";
+import Button from "@/app/_components/Button";
 import Link from "next/link";
 import { motion } from "framer-motion";
+import gsap from "gsap";
+import { useGSAP } from "@gsap/react";
 
 const caseStudies = [
   {
@@ -165,7 +168,7 @@ function ReviewVisual() {
         <div className="h-2.5 w-[75%] rounded-full bg-zinc-100 dark:bg-zinc-700" />
       </div>
 
-      <div className="absolute -right-1 -top-4 flex size-16 rotate-6 items-center justify-center rounded-xl border border-purple-100 bg-white text-purple-700 shadow-lg dark:border-purple-400/20 dark:bg-zinc-800 dark:text-purple-300 sm:-right-3 sm:size-20">
+      <div className="absolute -right-1 -top-4 flex size-16 rotate-6 items-center justify-center rounded-xl border text-(--icon-primary) transition-all duration-300 group-hover:scale-105 group-hover:bg-(--icon-bg) group-hover:text-(--icon-primary) border-purple-100 bg-purple-50 dark:border-purple-400/20 dark:bg-zinc-800 dark:text-purple-300 sm:-right-3 sm:size-20">
         <ShoppingCart size={32} strokeWidth={1.6} />
       </div>
     </div>
@@ -375,6 +378,26 @@ function BusinessCard({ study, index, link }) {
 }
 
 export default function BusinessImpactSection() {
+  useGSAP(() => {
+    const scrollTimeline = gsap.timeline({
+      scrollTrigger: {
+        trigger: "#how-i-help",
+        start: "top center",
+      },
+    });
+
+    scrollTimeline.from(
+      ".cards div",
+      {
+        opacity: 0,
+        duration: 1,
+        ease: "power1.inOut",
+        stagger: 0.02,
+      },
+      "-=0.05",
+    );
+  }, []);
+
   return (
     <motion.section
       initial={{ opacity: 0, y: 40 }}
@@ -400,7 +423,7 @@ export default function BusinessImpactSection() {
           </div>
 
           {/* Case studies */}
-          <div className="grid grid-cols-1 items-stretch gap-6 lg:grid-cols-2 lg:gap-7">
+          <div className="cards grid grid-cols-1 items-stretch gap-6 lg:grid-cols-2 lg:gap-7">
             {caseStudies.map((study, index) => (
               <div key={study.number}>
                 {study.design === "BusinessCard" ? (

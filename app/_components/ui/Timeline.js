@@ -27,7 +27,7 @@ export const Timeline = () => {
 
   return (
     <section
-      className="w-full bg-white dark:bg-neutral-950 md:px-10"
+      className="w-full bg-white dark:bg-neutral-950 md:px-10 overflow-hidden"
       id="timeline"
       ref={containerRef}
     >
@@ -42,11 +42,14 @@ export const Timeline = () => {
         }}
       >
         <div className="max-w-7xl mx-auto pb-12 pt-32 px-4 md:px-8">
-          <HeadingSecondary>Changelog from my career</HeadingSecondary>
+          <h1 className="mb-8 text-2xl font-bold text-zinc-800 md:text-3xl dark:text-zinc-100">
+            A Timeline of Growth
+          </h1>
           <Paragraph className="mt-6 mb-0 max-w-4xl">
-            I&apos;ve been crafting modern, responsive, and accessible web
-            interfaces as a Front-End Web Developer. Below is a timeline of the
-            projects, roles, and milestones that define my career.
+            Every role, project, and challenge has been an opportunity to learn,
+            build, and improve. Explore my journey as a Web Developer, from
+            creating responsive web experiences to solving technical challenges
+            and delivering meaningful solutions for businesses.
           </Paragraph>
         </div>
 
@@ -61,16 +64,16 @@ export const Timeline = () => {
                   <div className="h-4 w-4 rounded-full bg-neutral-200 dark:bg-neutral-800 border border-neutral-300 dark:border-neutral-700 p-2" />
                 </div>
                 {/* desktop */}
-                <h3 className="hidden md:block text-lg md:pl-20 font-bold text-zinc-700 dark:text-zinc-200 ">
+                <span className="hidden md:block text-lg md:pl-20 font-bold text-zinc-700 dark:text-zinc-200 ">
                   {item.title}
-                </h3>
+                </span>
               </div>
 
               <div className="relative pl-20 pr-4 md:pl-4 w-full">
                 {/* mobile */}
-                <h3 className="md:hidden block text-lg mb-4 text-left font-bold text-zinc-700 dark:text-zinc-200 ">
+                <span className="md:hidden block text-lg mb-4 text-left font-bold text-zinc-700 dark:text-zinc-200 ">
                   {item.title}
-                </h3>
+                </span>
                 {item.content}{" "}
               </div>
             </div>
