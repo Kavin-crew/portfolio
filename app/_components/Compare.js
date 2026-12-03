@@ -230,7 +230,7 @@ export function Compare({
         style={{ left: `${initialPercentage}%` }}
       >
         {showHandlebar && (
-          <div className="absolute top-1/2 left-1/2 flex h-10 w-10 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white text-neutral-900 shadow-lg ring-1 ring-black/10 transition-transform group-active:scale-95">
+          <div className="absolute top-1/2 left-1/2 flex h-10 w-10 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-(--icon-bg) text-(--icon-primary) shadow-lg ring-1 ring-(--icon-border) transition-transform group-active:scale-95">
             <svg
               width="20"
               height="20"

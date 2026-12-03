@@ -4,7 +4,36 @@ import HeadingTertiary from "@/app/_components/HeadingTertiary";
 import Paragraph from "@/app/_components/Paragraph";
 import { ThreeDMarquee } from "@/app/_components/ui//3d-marquee";
 import Image from "next/image";
-import Compare from "../_components/Compare";
+import Compare from "@/app/_components/Compare";
+import { Trophy, Award } from "lucide-react";
+
+const awards = [
+  {
+    title: "Top Performer Award",
+    description:
+      "Recognized for consistent performance, quality of work, and dedication to delivering results.",
+    icon: Trophy,
+  },
+  {
+    title: "Extra Mile Award",
+    description:
+      "Recognized for going beyond regular responsibilities through initiative, commitment, and hard work.",
+    icon: Award,
+  },
+];
+const proweaverAwards = [
+  {
+    title: "Top Performer Award",
+    description: "Recognized for highest performance and contributions.",
+    icon: Trophy,
+  },
+  {
+    title: "WordPress Ace Developer",
+    description:
+      "Recognized for exceptional skills and contributions in WordPress development.",
+    icon: Award,
+  },
+];
 
 // Timeline images
 export const workScreenshot = [
@@ -433,7 +462,7 @@ export const workScreenshotFreelance = [
   {
     image:
       "https://res.cloudinary.com/kavin-crew/image/upload/q_auto/f_auto/v1776579643/portfolio-images/Fence_Fenders_f43drl.webp",
-    url: "https://powderblue-emu-898991.hostingersite.com/",
+    url: "https://fencefenders.com/",
   },
   {
     image:
@@ -490,15 +519,15 @@ export const workScreenshotFreelance = [
 // Timeline Data
 export const timelineData = [
   {
-    title: "May 2026 - Present",
+    title: "Dec 2025 - Present",
     content: (
       <div key="present" id="cybermonx" className="scroll-mt-45">
-        <h2 className="mb-8 text-xl md:text-1xl font-bold text-zinc-800 dark:text-zinc-100 ">
-          Part-time Web Customization
+        <h2 className="mb-4 md:mb-8 text-xl md:text-1xl font-bold text-zinc-800 dark:text-zinc-100 ">
+          Freelance & Contract Web Developer
           <Link href="https://monx.team/" target="_blank">
-            <span className="text-violet-400 dark:text-via-violet-300">
+            <span className="block text-violet-400 dark:text-via-violet-300">
               {" "}
-              @ CyberMonx
+              Various Clients & @ CyberMonx
             </span>
           </Link>
         </h2>
@@ -508,7 +537,6 @@ export const timelineData = [
           WordPress development, website maintenance, hosting management, lead
           generation forms, security improvements, and marketing design.
         </Paragraph>
-
         <Paragraph>
           <span className="block font-semibold">01 — CEO Website Redesign</span>{" "}
           Coordinated with executives, gathered assets, created initial mockups,
@@ -529,21 +557,13 @@ export const timelineData = [
           Designed and configured Zoho Forms for lead collection and campaigns,
           and created promotional graphics for F&B brands using Canva.
         </Paragraph>
-
         <Link
           href="https://wordpress-1563545-6653705.cloudwaysapps.com/"
           target="_blank"
         >
-          {/* <Image
-            src="https://res.cloudinary.com/kavin-crew/image/upload/v1795843605/portfolio-images/Stefano-Pasarello-_-The-Tax-Polyglot-11-28-2026_10_53_AM-mockup_d4delh.webp"
-            width="822"
-            height="500"
-            alt="Personal branding website of Stefano Pasarello in laptop and mobile view"
-            className="rounded-2xl"
-          /> */}
           <Compare
-            firstImage="https://res.cloudinary.com/kavin-crew/image/upload/v1796225689/portfolio-images/stefano-pasarello-old-site_h4ps5e.webp"
-            secondImage="https://res.cloudinary.com/kavin-crew/image/upload/v1796225689/portfolio-images/stefano-pasarello-new-site_ruk1i9.webp"
+            firstImage="https://res.cloudinary.com/kavin-crew/image/upload/v1796273047/portfolio-images/stefano-pasarello-old-site_h4ps5e.webp"
+            secondImage="https://res.cloudinary.com/kavin-crew/image/upload/v1796273071/portfolio-images/stefano-pasarello-new-site_ruk1i9.webp"
             firstLabel="Old site"
             secondLabel="New site"
             alt1="Current Stefano Passarello site"
@@ -553,40 +573,49 @@ export const timelineData = [
             priority
           />
         </Link>
-      </div>
-    ),
-  },
-  {
-    title: "Dec 2025 - April 2026",
-    content: (
-      <div key="2026">
-        <h2 className="mb-8 text-xl md:text-1xl font-bold text-zinc-800 dark:text-zinc-100 ">
-          Web Developer (Freelance Team Collaboration)
-        </h2>
-        <Paragraph>
-          Build and maintain responsive WordPress websites using Elementor,
-          focusing on SEO, performance, and user experience. Work alongside a
-          freelance team to deliver customized solutions, optimize site
-          structure, and ensure long-term scalability and reliability.
-        </Paragraph>
 
-        <h3 className="text-lg font-semibold mb-5 text-zinc-800 dark:text-zinc-100">
+        <h3 className="mt-24 text-lg font-semibold mb-5 text-zinc-800 dark:text-zinc-100">
           Career Highlights
         </h3>
         <Paragraph>
-          A curated selection of impactful projects I’ve contributed to,
-          showcasing my ability to translate client requirements into refined,
-          user-centric web experiences that drive engagement and results.
+          Explore selected projects where I transformed client requirements into
+          website designs and functional digital experiences, from initial
+          concepts in Figma to fully responsive WordPress websites.
         </Paragraph>
         <ThreeDMarquee items={workScreenshotFreelance} />
       </div>
     ),
   },
+  // {
+  //   title: "Dec 2025 - April 2026",
+  //   content: (
+  //     <div key="2026" id="freelance" className="scroll-mt-45">
+  //       <h2 className="mb-8 text-xl md:text-1xl font-bold text-zinc-800 dark:text-zinc-100 ">
+  //         Web Developer (Freelance Team Collaboration)
+  //       </h2>
+  //       <Paragraph>
+  //         Collaborated with a freelance team to design and develop WordPress
+  //         websites from concept to completion, translating client requirements
+  //         into Figma layouts and responsive Elementor implementations.
+  //       </Paragraph>
+
+  //       <h3 className="text-xl font-semibold mb-5 text-zinc-800 dark:text-zinc-100">
+  //         Career Highlights
+  //       </h3>
+  //       <Paragraph>
+  //         A curated selection of impactful projects I’ve contributed to,
+  //         showcasing my ability to translate client requirements into refined,
+  //         user-centric web experiences that drive engagement and results.
+  //       </Paragraph>
+  //       <ThreeDMarquee items={workScreenshotFreelance} />
+  //     </div>
+  //   ),
+  // },
   {
     title: "Mar 2024 - Jan 2026",
     content: (
       <div key="2024" id="yotpo" className="scroll-mt-45">
-        <h2 className="mb-8 text-xl md:text-1xl font-bold text-zinc-800 dark:text-zinc-100 ">
+        <h2 className="mb-4 md:mb-8 text-xl md:text-1xl font-bold text-zinc-800 dark:text-zinc-100 ">
           Web Customization Developer
           <Link href="https://www.yotpo.com/" target="_blank">
             <span className="text-violet-400 dark:text-via-violet-300">
@@ -596,35 +625,49 @@ export const timelineData = [
           </Link>
         </h2>
         <Paragraph>
-          In my role as a Customizations UGC Developer, I design, develop, and
-          implement customized web components that enhance client websites and
-          user-generated content experiences. My work involves creating and
-          optimizing responsive on-site widgets, email review requests, and
-          visual galleries using HTML, CSS, and modern front-end development
-          practices. I ensure all deliverables meet high standards of
-          performance, accessibility, and cross-browser compatibility.
-        </Paragraph>
-        <Paragraph>
-          Collaborating closely with designers, developers, and clients, I
-          translate design specifications into functional, visually consistent
-          solutions that align with brand and technical requirements. I manage
-          multiple customization requests, maintaining clear communication and
-          timely delivery while conducting quality and security assessments to
-          ensure code reliability.
-        </Paragraph>
-        <Paragraph>
-          Additionally, I contribute to ongoing improvements in scalability,
-          maintainability, and workflow efficiency by researching emerging
-          technologies and implementing best practices across projects.
+          Developed and customized front-end components for e-commerce websites,
+          focusing on user-generated content experiences such as review widgets,
+          email review requests, and visual galleries. Used HTML, CSS, and
+          JavaScript to deliver responsive, accessible, and brand-aligned
+          solutions while collaborating with designers, developers, and clients.
         </Paragraph>
 
-        <h3 className="text-lg font-semibold mb-5 text-zinc-800 dark:text-zinc-100">
+        <h3 className="text-xl font-semibold mb-5 text-zinc-800 dark:text-zinc-100">
+          Recognition & Awards
+        </h3>
+
+        <div className="flex flex-col gap-4">
+          {awards.map((award) => {
+            const Icon = award.icon;
+            return (
+              <div
+                key={award.title}
+                className="flex items-start gap-4 first:pt-0 last:pb-0"
+              >
+                <div className="flex size-10 shrink-0 mt-1.5 items-center justify-center rounded-xl bg-(--icon-bg) border border-(--icon-border)">
+                  <Icon
+                    className="size-5 text-(--icon-primary)"
+                    strokeWidth={1.8}
+                  />
+                </div>
+
+                <div className="min-w-0 space-y-1">
+                  <h4 className="font-semibold">{award.title}</h4>
+
+                  <p className="text-sm leading-relaxed">{award.description}</p>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+
+        <h3 className="mt-8 text-xl font-semibold mb-5 text-zinc-800 dark:text-zinc-100">
           Career Highlights
         </h3>
         <Paragraph>
-          A selection of impactful projects I contributed to during my tenure,
-          demonstrating my ability to turn requirements into polished,
-          user-focused web experiences.
+          A collection of front-end customization projects showcasing my work
+          with e-commerce widgets, user-generated content, and responsive web
+          experiences.
         </Paragraph>
         <ThreeDMarquee items={workScreenshot} />
       </div>
@@ -634,7 +677,7 @@ export const timelineData = [
     title: "Feb 2022 - Jan 2024",
     content: (
       <div key="2022" id="proweaver" className="scroll-mt-45">
-        <h2 className="mb-8 text-xl md:text-1xl font-bold text-zinc-800 dark:text-zinc-100 ">
+        <h2 className="mb-4 md:mb-8 text-xl md:text-1xl font-bold text-zinc-800 dark:text-zinc-100 ">
           Web Developer ll
           <Link href="https://www.proweaver.com/" target="_blank">
             <span className="text-violet-400 dark:text-via-violet-300">
@@ -644,20 +687,44 @@ export const timelineData = [
           </Link>
         </h2>
         <Paragraph>
-          I create website pages based on provided design layouts while ensuring
-          the continuous upkeep and improvement of existing sites. I accurately
-          interpret and implement client instructions, collaborate effectively
-          with team members and stakeholders, and resolve any bugs or technical
-          issues that arise. Throughout my work, I consistently adhere to
-          company standards and guidelines.
+          Developed and maintained client websites by translating provided
+          design layouts into functional, responsive web pages. Collaborated
+          with team members to implement client requirements, resolve technical
+          issues, and ensure consistent quality across website projects.
         </Paragraph>
-        <h3 className="text-lg font-semibold mb-5 text-zinc-800 dark:text-zinc-100">
+
+        <div className="flex flex-col gap-4">
+          {proweaverAwards.map((award) => {
+            const Icon = award.icon;
+            return (
+              <div
+                key={award.title}
+                className="flex items-start gap-4 first:pt-0 last:pb-0"
+              >
+                <div className="flex size-10 shrink-0 mt-1.5 items-center justify-center rounded-xl bg-(--icon-bg) border border-(--icon-border)">
+                  <Icon
+                    className="size-5 text-(--icon-primary)"
+                    strokeWidth={1.8}
+                  />
+                </div>
+
+                <div className="min-w-0 space-y-1">
+                  <h4 className="font-semibold">{award.title}</h4>
+
+                  <p className="text-sm leading-relaxed">{award.description}</p>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+
+        <h3 className="mt-8 text-xl font-semibold mb-5 text-zinc-800 dark:text-zinc-100">
           Career Highlights
         </h3>
         <Paragraph>
-          This section features the projects that defined my journey within the
-          company—highlighting challenges solved, skills refined, and
-          contributions to products used by real users.
+          Selected website development projects showcasing my experience in
+          design implementation, front-end development, website maintenance, and
+          problem-solving.
         </Paragraph>
         <ThreeDMarquee items={workScreenshotWeaver} />
       </div>
@@ -667,7 +734,7 @@ export const timelineData = [
     title: "Nov 2017 - Mar 2022",
     content: (
       <div key="2017" id="pmaxglobal" className="scroll-mt-45">
-        <h2 className="mb-8 text-xl md:text-1xl font-bold text-zinc-800 dark:text-zinc-100 ">
+        <h2 className="mb-4 md:mb-8 text-xl md:text-1xl font-bold text-zinc-800 dark:text-zinc-100 ">
           Informatics Analyst l
           <Link
             href="https://www.linkedin.com/company/pmaxglobal"

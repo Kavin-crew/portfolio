@@ -62,7 +62,7 @@ const caseStudies = [
       "Built responsive WordPress websites using Elementor, custom styling, and thoughtful page structures tailored to business needs.",
     result:
       "A professional online presence that communicates your brand, showcases your services, and gives visitors a clear path to connect.",
-    link: "/timeline#cybermonx",
+    link: "/timeline#freelance",
     design: "websiteCreationVisual",
   },
   {
@@ -283,12 +283,14 @@ function AdditionalServiceCard({
         </div>
 
         <div className="flex items-start justify-between gap-3">
-          <Heading as="h3">{title}</Heading>
+          <Heading as="h3" className="max-w-120">
+            {title}
+          </Heading>
 
           <ArrowUpRight className="mt-1 size-6 shrink-0 text-purple-600 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1 dark:text-purple-400" />
         </div>
 
-        <Paragraph className="mt-4 mb-0! text-small leading-7">
+        <Paragraph className="mt-4 mb-0! text-small leading-7 max-w-120">
           {description}
         </Paragraph>
 
@@ -324,16 +326,15 @@ function BusinessCard({ study, index, link }) {
 
         {/* Heading */}
         <div className="flex items-start justify-between gap-3">
-          <h3 className="text-fs-h3 font-semibold tracking-tight leading-tight text-(--color-heading)">
+          <h3 className="text-fs-h3 font-semibold tracking-tight leading-tight text-(--color-heading) max-w-120">
             {study.title}
           </h3>
-          <Heading as="h3">{study.subtitle}</Heading>
 
           <ArrowUpRight className="mt-1 size-6 shrink-0 text-purple-600 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1 dark:text-purple-400" />
         </div>
 
         {/* Problem */}
-        <Paragraph className="mt-4 mb-0! text-small leading-7">
+        <Paragraph className="mt-4 mb-0! max-w-120 text-small leading-7">
           {study.problem}
         </Paragraph>
 
@@ -409,9 +410,9 @@ export default function BusinessImpactSection() {
         ease: "easeInOut",
       }}
       id="business-impact"
-      className="relative isolate overflow-hidden bg-page py-20 transition-colors duration-300 md:py-30"
+      className="relative isolate overflow-hidden bg-page py-20 transition-colors duration-300 md:py-30 scroll-mt-10"
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-360 px-4 sm:px-6 lg:px-8">
         <div id="how-i-help" className="scroll-mt-24">
           {/* Section heading */}
           <div className="mx-auto mb-12 md:mb-16">

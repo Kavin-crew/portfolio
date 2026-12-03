@@ -54,7 +54,7 @@ export function Hero() {
           ease: "easeInOut",
         }}
         id="about"
-        className="relative flex flex-col gap-4 items-center justify-center px-4 lg:px-7 py-20 lg:py-30 overflow-hidden max-w-7xl"
+        className="relative flex flex-col gap-4 items-center justify-center px-4 lg:px-7 py-20 lg:py-30 overflow-hidden max-w-360"
       >
         <div className="flex justify-center items-center flex-col text-center px-0 md:px-8 lg:px-10 mb-14">
           <Image
@@ -76,8 +76,8 @@ export function Hero() {
             uptime—delivering measurable speed and growth from day one.
           </Paragraph>
           <div className="flex flex-wrap items-center justify-center gap-4">
-            <Button href="mailto:abreganakavin@gmail.com?subject=Project%discussion">
-              Let&apos;s discuss your project
+            <Button href="/#business-impact">
+              See How I Help Businesses Grow
             </Button>
             <Button
               href="mailto:abreganakavin@gmail.com?subject=WordPress%20test%20project"
