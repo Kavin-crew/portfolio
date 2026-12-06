@@ -11,10 +11,12 @@ export default function Footer() {
   return (
     <footer className="border-t border-zinc-100 dark:border-zinc-700/40 bg-page overflow-hidden pt-20 lg:pt-30">
       <div
-        className="block md:flex gap-20 mx-auto max-w-7xl px-4 lg:px-8 relative z-10 scroll-mt-30"
+        className="block md:flex md:justify-between gap-20 mx-auto max-w-360 px-4 lg:px-8 relative z-10 scroll-mt-30"
         id="contact"
       >
-        <div className="md:w-4/6 w-full">
+        <div className="md:w-4/6 w-full max-w-2xl">
+          {" "}
+          md:justify-between
           <h2 className="text-fs-h2 font-bold tracking-tight leading-tight text-heading mb-6">
             Looking for a{" "}
             <span className="text-(--color-accent)">

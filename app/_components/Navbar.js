@@ -20,7 +20,7 @@ export function NavbarDemo() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   return (
-    <header className="relative w-full">
+    <header className="relative w-full overflow-hidden">
       <Navbar>
         {/* Desktop Navigation */}
         <NavBody>
