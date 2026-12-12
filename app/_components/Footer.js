@@ -16,7 +16,6 @@ export default function Footer() {
       >
         <div className="md:w-4/6 w-full max-w-2xl">
           {" "}
-          md:justify-between
           <h2 className="text-fs-h2 font-bold tracking-tight leading-tight text-heading mb-6">
             Looking for a{" "}
             <span className="text-(--color-accent)">
