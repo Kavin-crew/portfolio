@@ -519,7 +519,7 @@ export const workScreenshotFreelance = [
 // Timeline Data
 export const timelineData = [
   {
-    title: "Dec 2025 - Present",
+    title: "Dec 2025 - Dec 2026",
     content: (
       <div key="present" id="cybermonx" className="scroll-mt-45">
         <h2 className="mb-4 md:mb-8 text-xl md:text-1xl font-bold text-zinc-800 dark:text-zinc-100 ">

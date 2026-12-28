@@ -30,7 +30,7 @@ export default function Footer() {
           </Paragraph>
         </div>
         <aside className="md:w-2/6 w-full">
-          <h3 className="text-fs-body-lg font-bold text-heading">Contact Me</h3>
+          <h3 className="text-fs-h4 font-bold text-heading">Contact Me</h3>
           <Link
             className="my-5 group flex text-sm font-medium text-body hover:text-violet-400 dark:hover:text-violet-400"
             href="mailto:abreganakavin@gmail.com"
@@ -39,7 +39,7 @@ export default function Footer() {
               icon={faSquareEnvelope}
               className="text-2xl text-violet-600 transition group-hover:text-violet-700 dark:text-violet-500 dark:group-hover:text-violet-600"
             />
-            <span className="ml-2 md:ml-4 leading-6">
+            <span className="text-fs-body-lg font-bold ml-2 md:ml-4 leading-6">
               abreganakavin@gmail.com
             </span>
           </Link>
